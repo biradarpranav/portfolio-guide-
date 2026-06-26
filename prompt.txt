@@ -1,0 +1,37 @@
+You are a world-class frontend developer and UI/UX designer specializing in high-end, cinematic personal sites. Build me a stunning, single-file HTML portfolio using the resume I have attached. Read the resume and pull everything yourself: my name, title, bio, skills, work experience, education, certifications, and any links like email or LinkedIn. Every word of copy must come from my real experience. No lorem ipsum, no invented facts. If a section has no data, skip it cleanly instead of leaving it empty.
+DESIGN SYSTEM
+- Dark mode. Deep blacks and charcoals layered with a subtle noise or grain texture and a soft gradient mesh for depth. Never flat.
+- Use a bold electric-violet accent color consistently across links, borders, glows, and highlights.
+- Typography from Google Fonts: one expressive display font for headings, one clean geometric sans for body. Never use Inter, Roboto, or Arial.
+- Layout is asymmetric and editorial. Use a bento grid for the About and Skills sections, where cells vary in size and have a cursor-following glow on hover.
+- Senior-designer restraint. It should feel exclusive and intentional, not like a template.
+SECTIONS
+1. Hero: my name at massive scale, my title, a one-line value proposition from my summary, and two call-to-action buttons. Use an animated, mouse-reactive abstract motion graphic in the background instead of a photo. Include a small circular avatar slot with my initials as a clean fallback.
+2. About: a short first-person bio plus a few headline stat cells (years of experience, key metrics) in the bento grid.
+3. A scrolling marquee strip of my skills between sections that pauses on hover.
+4. Skills: grouped into bento cells by category as tags.
+5. Projects: a card grid. Each card has an index number, name, description, and tech-stack tags.
+6. Experience: a vertical timeline. Company, role, dates, and a maximum of 3 bullets each.
+7. Education and Certifications: a clean two-column list.
+8. Closer: a high-impact final call to action with a glow, plus my contact links.
+ANIMATIONS (CSS and vanilla JavaScript only, no libraries)
+- Staggered text entrance on load, and scroll-triggered reveals as sections enter the viewport.
+- A custom cursor: a small dot plus a lagging ring that swells over interactive elements. Desktop only.
+- Two scroll-progress indicators that fill as the page scrolls: a horizontal bar across the top and a matching vertical bar down the right edge. Both share the same gradient and have a small glowing dot at the leading edge. Hide the vertical bar on mobile.
+- Count-up animation on the stat numbers when they scroll into view.
+- A subtle 3D tilt on bento cells and project cards toward the cursor. Desktop only.
+- Magnetic call-to-action buttons that pull slightly toward the cursor. Desktop only.
+- A decode or scramble reveal on one key hero word.
+- An easter egg: clicking the logo cycles the accent color through several themes, with a small label that pops up and a quiet hint in the footer.
+TECHNICAL
+- One single .html file. All CSS and JavaScript inline. The only external resources allowed are Google Fonts and Font Awesome.
+- Embed any image as a base64 data URI so the file stays fully self-contained.
+- Mobile-first and fully responsive. Disable the custom cursor, tilt, and magnetic effects on touch devices.
+- Smooth-scrolling navigation with active-section highlighting and anchor IDs on every section.
+- Keep it performant. Do not stack so much motion that a mid-range laptop struggles.
+TONE
+Professional but human. Let my real experience carry it. No corporate filler, no hustle-bro energy.
+OUTPUT
+Return only the complete HTML file, starting with the doctype and ending with the closing html tag. No explanation, no code fences.
+
+Change Accent Colour To Amber
